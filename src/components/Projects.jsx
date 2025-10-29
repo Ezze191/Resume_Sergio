@@ -2,6 +2,11 @@ import React from 'react'
 import { Folder, ExternalLink, Github } from 'lucide-react'
 import SubenIMG from '../imgs/1.png'
 import FullControliMG from '../imgs/2.png'
+import RolControlImg from '../imgs/roll_control.png'
+import subsystem from '../imgs/suscription_system.png'
+import Coffe from '../imgs/coffe.png'
+import unett from '../imgs/unett.png'
+
 
 const projects = [
   {
@@ -10,7 +15,7 @@ const projects = [
     description: 'This is a software that manages the inventory control of the types of rolls of the Milenio newspaper.',
     technologies: ['C#', 'Windows Forms', 'MySQL'],
     github: 'https://github.com/Ezze191/RollControl.git',
-    image: 'https://private-user-images.githubusercontent.com/162271736/464833235-88974d46-867f-4edf-b96f-6769871ae240.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjE3MTY4NjcsIm5iZiI6MTc2MTcxNjU2NywicGF0aCI6Ii8xNjIyNzE3MzYvNDY0ODMzMjM1LTg4OTc0ZDQ2LTg2N2YtNGVkZi1iOTZmLTY3Njk4NzFhZTI0MC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUxMDI5JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MTAyOVQwNTQyNDdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT01YzZmMjZmM2RjMzVkMThiZmI3ZDIxMmU1NzgwMDQ5ZWE0YWRkZThlYjE1NjdmNTllYzhjYWNiZWQ3NGZkOGNlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.JS4fVKc8QUzD4CFSXn4OFis5LiuVix4ErnOO0vgFjH4',
+    image: RolControlImg, 
     fallbackColor: 'bg-gradient-to-br from-blue-400 to-blue-600'
   },
   {
@@ -19,7 +24,7 @@ const projects = [
     description: 'System to manage internal subscriptions to Milenio for better control',
     technologies: ['React', 'Laravel', 'Bootstrap', 'MySQL'],
     github: 'https://github.com/Ezze191/Sistema-de-Suscripciones.git',
-    image: 'https://private-user-images.githubusercontent.com/162271736/464850849-7dd3b0aa-3808-404a-98ae-4854f0ec4acb.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjE3MTY5MTUsIm5iZiI6MTc2MTcxNjYxNSwicGF0aCI6Ii8xNjIyNzE3MzYvNDY0ODUwODQ5LTdkZDNiMGFhLTM4MDgtNDA0YS05OGFlLTQ4NTRmMGVjNGFjYi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUxMDI5JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MTAyOVQwNTQzMzVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05YmFjYjlmOWIwMDM5NzFmN2ZjZGIyNDA1M2E0ZmNjODdjMzNhMDhhNGJkZDUxMTIxODg2NzQ1YTk3OTRhNDI3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.h2KGLPyQSVCZparb-VzioGYJaZ-jhlQ4vg9VSNI4U_k',
+    image: subsystem,
     fallbackColor: 'bg-gradient-to-br from-purple-400 to-purple-600'
   },
   {
@@ -28,7 +33,7 @@ const projects = [
     description: 'System Software Project that can manage purchases and sales of cafeterias, allowing them greater control over their products.',
     technologies: ['C#', 'Windows Forms', 'MySQL'],
     github: 'https://github.com/Ezze191/CoffeManagement.git',
-    image: 'https://private-user-images.githubusercontent.com/162271736/464856797-8134bb46-8742-4646-8273-657a40b74f8d.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjE3MTY5ODUsIm5iZiI6MTc2MTcxNjY4NSwicGF0aCI6Ii8xNjIyNzE3MzYvNDY0ODU2Nzk3LTgxMzRiYjQ2LTg3NDItNDY0Ni04MjczLTY1N2E0MGI3NGY4ZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUxMDI5JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MTAyOVQwNTQ0NDVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00NzI2NmEyYjRhYmEyNDI4NDMzZDYwZTRmNTgxNmU1MGE2ZTRkZTc5YzgzZWRjNmY3NGMyNzk2ODYxOTEwYTg0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.-m9lRYwsUTctdo5--B3K-tagKZEyYEkKBJbwFLZ_h3k',
+    image: Coffe,
     fallbackColor: 'bg-gradient-to-br from-cyan-400 to-cyan-600'
   },
   {
@@ -37,7 +42,7 @@ const projects = [
     description: 'Android mobile application of a social network focused on students of the Technological University of Torreón that connects with groups and the community.',
     technologies: ['HTML', 'CSS', 'JS', 'PHP', 'Firebase', 'MySQL', 'Kotlin'],
     github: 'https://github.com/tu-usuario/social-analytics',
-    image: 'https://private-user-images.githubusercontent.com/162271736/464863700-dfc5d468-5951-417c-aaf7-4d0e012a4cb5.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjE3MTcwMTksIm5iZiI6MTc2MTcxNjcxOSwicGF0aCI6Ii8xNjIyNzE3MzYvNDY0ODYzNzAwLWRmYzVkNDY4LTU5NTEtNDE3Yy1hYWY3LTRkMGUwMTJhNGNiNS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUxMDI5JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MTAyOVQwNTQ1MTlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00ODQzYTIxM2E1ZTMyMzM3MzVmODllMjVmZTAxYTcyNjU2OGVkYTlkMWFiZTIwYzc3YmJmNzg1ZTIxYTY0NDc2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.AMXmJq5-lIBAivC8OAZH3euRIIwGCH9grX3q2HYH7mY',
+    image: unett,
     fallbackColor: 'bg-gradient-to-br from-pink-400 to-pink-600'
   },
   {
